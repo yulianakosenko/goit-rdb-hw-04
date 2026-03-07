@@ -203,13 +203,13 @@ goit-rdb-hw-04
 ├── answers.txt
 ├── README.md
 │
-├── p1_tables.png
-├── p1_insert.png
-├── p1_join.png
-├── p1_count.png
-├── p1_left_join.png
-├── p1_filter.png
-└── p_final_query.png
+├── p1b_tables.png
+├── p2_insert.png
+├── p3_join.png
+├── p4_count.png
+├── p4a_left_join.png
+├── p4b_filter.png
+└── p4c_final_query.png
 ```
 
 ---
