@@ -1,0 +1,5 @@
+INNER JOIN returns only rows where there is a match in both tables.
+
+LEFT JOIN returns all rows from the left table even if there is no match in the right table.
+
+Therefore, when replacing INNER JOIN with LEFT JOIN, the number of rows may increase because unmatched rows from the left table are also returned.
